@@ -125,3 +125,26 @@
   * **blocking me:** đang làm tôi bị kẹt / cản trở
 
   * **reminder:** lời nhắc nhở
+
+## 10. Được cử đi onsite & Cách hòa nhập với môi trường mới
+
+* **Question:** *"If you are asked to go onsite, are you willing to go? What would you do to adapt to the new environment?"*
+
+### Trường hợp 1: Đi onsite tại văn phòng khách hàng (Client's office)
+
+> "Yes, I am willing to go onsite at the client's office if the project needs me. It is a great chance to communicate directly with the client, understand requirements faster, and build trust. To adapt well, I will follow their office rules and working style closely. I will stay polite, listen carefully, and keep a good attitude every day."
+
+* **Key Vocabulary:**
+  * **build trust:** xây dựng lòng tin
+  * **office rules:** nội quy văn phòng
+  * **keep a good attitude:** giữ thái độ tốt
+
+### Trường hợp 2: Chuyển sang chi nhánh/site khác (Ví dụ: Đà Nẵng ra Hà Nội)
+
+> "Yes, I am open to moving to another branch, like from Da Nang to Hanoi, if there is a good opportunity. Since it is still our company, the core process is familiar. To settle in quickly, I will actively introduce myself and talk with my new teammates. I will also ask for help when needed, join team lunches or activities, and get used to the new city step by step."
+
+* **Key Vocabulary:**
+  * **branch:** chi nhánh
+  * **settle in:** ổn định / quen với chỗ mới
+  * **core process:** quy trình cốt lõi
+  * **step by step:** từng bước một
